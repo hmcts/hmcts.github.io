@@ -12,7 +12,7 @@ jobs:
     name: Check spelling
     steps:
       - name: Spell-Check
-        uses: check-spelling/check-spelling@v0.0.26
+        uses: check-spelling/check-spelling@v0.0.27
         with:
           checkout: true
           # don't check extra dictionaries
