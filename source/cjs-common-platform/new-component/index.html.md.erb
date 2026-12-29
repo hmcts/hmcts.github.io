@@ -59,7 +59,7 @@ Use the [chart selected during onboarding](https://github.com/hmcts/cpp-helm-cha
 
 ### 4A. Set the version to deploy
 
-Create or update the service's `<service>_image_tag` entry in [`cpp.pipeline/aks-pipeline.versions.yml`](https://github.com/hmcts/cpp.pipeline/blob/master/aks-pipeline.versions.yml). The central context-service build updates this entry automatically unless `skipVersionRegistryUpdate` is selected. For another build route, set it to the image tag produced in step 1.
+Create or update the service's `<service>_image_tag` entry in [`cpp.pipeline/aks-pipeline.versions.yml`](https://github.com/hmcts/cpp.pipeline/blob/main/aks-pipeline.versions.yml). The central context-service build updates this entry automatically unless `skipVersionRegistryUpdate` is selected. For another build route, set it to the image tag produced in step 1.
 
 [`helmsman_set_service_enabled.sh`](https://github.com/hmcts/cpp-aks-deploy/blob/main/scripts/helmsman_set_service_enabled.sh) derives the matching `<service>_enabled` variable from image-tag variables, except for variables in its exclusion list and variants routed by `image_tag_config.yaml`.
 
